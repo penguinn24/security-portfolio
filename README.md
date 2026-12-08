@@ -14,4 +14,4 @@ hands-on experience in SOC operations, endpoint security, and IT support.
 CrowdStrike, Sumo Logic, Microsoft Defender, Intune, PowerShell, Active Directory, PowerShell
 
 ## Contact
-[https://www.linkedin.com/in/dyl-stell/] · [dylanstellman@gmail.com]
+[LinkedIn](https://www.linkedin.com/in/dyl-stell/) · [dylanstellman@gmail.com](mailto:dylanstellman@gmail.com)
